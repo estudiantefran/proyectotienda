@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/styles_2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/resources.js"></script>
+    <title>Pilar de Oro · Catálogo</title>
+</head>
+<body>
+    <div class="page">
+        <!-- HEADER SEMÁNTICO -->
+        <header class="site-header">
+            <div class="top-bar container">
+                <div class="brand">
+                    <img src="./asset/logo.png" alt="Pilar de Oro logo" class="logo">
+                    <div>
+                        <span class="brand-title">PILAR DE ORO</span>
+                        <span class="brand-subtitle">Chocolate Artesanal</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <form class="search-form desktop-only" role="search">
+                        <input type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+                    </form>
+                    <button class="menu-toggle" aria-expanded="false" aria-label="Mostrar menú">☰</button>
+                    <button class="action-button desktop-only">Mi cuenta</button>
+                    <button class="cart-button desktop-only">Carrito <span>0</span></button>
+                </div>
+            </div>
+
+            <!-- NAV SEMÁNTICO -->
+            <nav class="main-nav container" aria-label="Navegación principal">
+                <a href="index.html">INICIO</a>
+                <a href="recursos.html" class="active">PRODUCTOS</a>
+                <a href="nosotros.html">NOSOTROS</a>
+                <a href="nosotros.html#contacto">CONTACTO</a>
+                <div class="nav-actions mobile-only">
+                    <form class="search-form" role="search">
+                        <input type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+                    </form>
+                    <button class="action-button">Mi cuenta</button>
+                    <button class="cart-button">Carrito <span>2</span></button>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Distribución con ASIDE para filtros laterales -->
+        <main class="container store-layout">
+
+    <!-- FILTROS -->
+    <aside class="filters-sidebar">
+        <h3>Filtrar por:</h3>
+
+        <div class="filter-group">
+            <h4>Línea</h4>
+            <label><input type="checkbox" data-filter="category" value="tradicional"> Tradicional</label><br>
+            <label><input type="checkbox" data-filter="category" value="gourmet"> Gourmet (70%+)</label>
+        </div>
+
+        <div class="filter-group">
+            <h4>Tamaño</h4>
+            <label><input type="checkbox" data-filter="size" value="50g"> 50g</label><br>
+            <label><input type="checkbox" data-filter="size" value="100g"> 100g</label><br>
+            <label><input type="checkbox" data-filter="size" value="250g"> 250g</label><br>
+            <label><input type="checkbox" data-filter="size" value="500g"> 500g</label>
+        </div>
+    </aside>
+
+    <!-- PRODUCTOS -->
+    <section class="products-list">
+        <h2>Todos nuestros productos</h2>
+
+        <div class="products-grid">
+
+            <article class="product-card" data-id="1" data-category="tradicional" data-size="50g">
+                <div class="card-image-container">
+                    <img src="./asset/choco50gr.jpeg" alt="Choco 50g" class="product-image">
+                </div>
+
+                <h3 class="product-title">Chocolate Costeño 50g</h3>
+                <p class="product-price">$ 6.500</p>
+
+                <button class="buy-button" onclick="showResourceDetail(1)">
+                    VER COMPLETO
+                </button>
+            </article>
+
+            <article class="product-card" data-id="2" data-category="tradicional" data-size="100g">
+                <div class="card-image-container">
+                    <img src="./asset/choco100gr.jpeg" alt="Choco 100g" class="product-image">
+                </div>
+
+                <h3 class="product-title">Chocolate Costeño 100g</h3>
+                <p class="product-price">$ 11.500</p>
+
+                <button class="buy-button" onclick="showResourceDetail(2)">
+                    VER COMPLETO
+                </button>
+            </article>
+            <article class="product-card" data-id="3" data-category="tradicional" data-size="250g">
+                <div class="card-image-container">
+                    <img src="./asset/choco250gr.jpeg" alt="Choco 250g" class="product-image">
+                </div>
+
+                <h3 class="product-title">Chocolate Costeño 250g</h3>
+                <p class="product-price">$ 24.000</p>
+
+                <button class="buy-button" onclick="showResourceDetail(3)">
+                    VER COMPLETO
+                </button>
+            </article>
+            <article class="product-card" data-id="7" data-category="tradicional"data-size="500g">
+
+                <div class="card-image-container">
+                <img src="./asset/choco500gr.jpeg" alt="Choco 500g" class="product-image">
+                </div>
+
+                <h3 class="product-title">
+                    Chocolate Costeño 500g
+                </h3>
+
+                <p class="product-price">
+                    $ 42.000
+                </p>
+
+                <button class="buy-button" onclick="showResourceDetail(7)">
+                VER COMPLETO
+                </button>
+
+            </article>
+             <article class="product-card" data-id="4" data-category="gourmet" data-size="100g">
+                <div class="card-image-container">
+                    <img src="./asset/presentacion70p.jpeg" alt="Choco Gourmet 70%" class="product-image">
+                </div>
+
+                <h3 class="product-title">Chocolate Gourmet 70% Cacao 100g</h3>
+                <p class="product-price">$ 15000</p>
+
+                <button class="buy-button" onclick="showResourceDetail(4)">
+                    VER COMPLETO
+                </button>
+            </article>
+            <article class="product-card" data-id="5" data-category="gourmet" data-size="100g">
+                <div class="card-image-container">
+                    <img src="./asset/presentacionbarra.jpeg" alt="Choco Gourmet 85%" class="product-image">
+                </div>
+
+                <h3 class="product-title">Chocolate Gourmet 85% Cacao 100g</h3>
+                <p class="product-price">$ 18000</p>
+
+                <button class="buy-button" onclick="showResourceDetail(5)">
+                    VER COMPLETO
+                </button>
+            </article>
+             <article class="product-card" data-id="6" data-category="gourmet" data-size="50g">
+                <div class="card-image-container">
+                    <img src="./asset/presentacionbarra2.jpeg" alt="Choco Gourmet 92%" class="product-image">
+                </div>
+
+                <h3 class="product-title">Chocolate Gourmet 92% Cacao 50g</h3>
+                <p class="product-price">$ 14000</p>
+
+                <button class="buy-button" onclick="showResourceDetail(6)">
+                    VER COMPLETO
+                </button>
+            </article>
+        </div>
+    </section>
+
+</main>
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <strong>PILAR DE ORO</strong>
+                        <p>Chocolate Artesanal Premium</p>
+                        <p>Tradición cordobesa desde Montería, Colombia.</p>
+                    </div>
+                    <div>
+                        <h4>Contacto</h4>
+                        <p>📧 info@pilardeoro.com</p>
+                        <p>📱3114056665</p>
+                        <div class="footer-socials">
+                            <span title="Facebook">f</span>
+                            <span title="Instagram">📷</span>
+                            <span title="WhatsApp">💬</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Información</h4>
+                        <p>Envíos a toda Colombia</p>
+                        <p>Garantía de calidad</p>
+                        <p>100% Artesanal</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 francisco navarro. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="index.html">Inicio</a>
+                        <a href="recursos.html">Productos</a>
+                        <a href="nosotros.html">Nosotros</a>
+                        <a href="#">Política de Privacidad</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

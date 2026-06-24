@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/styles_2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/resources.js"></script>
+    <title>Pilar de Oro · Autores y Contacto</title>
+</head>
+<body>
+    <div class="page">
+
+    <header class="site-header">
+        <div class="top-bar container">
+            <div class="brand">
+                <img src="./asset/logo.png" alt="Pilar de Oro logo" class="logo">
+                <div>
+                    <span class="brand-title">PILAR DE ORO</span>
+                    <span class="brand-subtitle">Chocolate Artesanal</span>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <form class="search-form desktop-only" role="search">
+                    <input type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+                </form>
+
+                <button class="menu-toggle" aria-expanded="false">☰</button>
+
+                <button class="action-button desktop-only">
+                    Mi cuenta
+                </button>
+
+                <button class="cart-button desktop-only">
+                    Carrito <span>0</span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="main-nav container">
+            <a href="index.html">INICIO</a>
+            <a href="recursos.html">PRODUCTOS</a>
+            <a href="nosotros.html" class="active">NOSOTROS</a>
+            <a href="#contacto">CONTACTO</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- QUIÉNES SOMOS -->
+        <section class="about container about-section">
+
+            <div class="about-grid">
+
+                <div class="about-copy">
+                    <h2>Nuestra Historia y Autores</h2>
+
+                    <p>
+                        Pilar de Oro nació de la pasión de artesanos cordobeses dedicados
+                        a rescatar las recetas ancestrales del chocolate con maíz cariaco.
+                        Ubicados en Montería, nuestro equipo trabaja directamente con
+                        productores locales de cacao para garantizar un comercio justo y
+                        un sabor premium que rinda homenaje a nuestras raíces caribeñas.
+                    </p>
+                </div>
+
+                <div class="about-image"></div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="contact-section container" id="contacto">
+
+            <div class="contact-card">
+
+                <h2 class="contact-title">
+                    Escríbenos tu Mensaje
+                </h2>
+
+                <form id="contact-form"
+                      class="contact-form"
+                      onsubmit="validateContactForm(event)">
+
+                    <div>
+                        <label class="form-label">
+                            Nombre Completo
+                        </label>
+
+                        <input
+                            type="text"
+                            name="fullname"
+                            placeholder="Ej. Juan Pérez"
+                            class="form-input"
+                            required>
+                    </div>
+
+                    <div>
+                        <label class="form-label">
+                            Correo Electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="juan@correo.com"
+                            class="form-input"
+                            required>
+                    </div>
+
+                    <div>
+                        <label class="form-label">
+                            Tu Mensaje
+                        </label>
+
+                        <textarea
+                            rows="5"
+                            name="message"
+                            placeholder="¿En qué te podemos ayudar?"
+                            class="form-input"
+                            required>
+                        </textarea>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="buy-button submit-btn">
+                        ENVIAR INFORMACIÓN
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+    <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <strong>PILAR DE ORO</strong>
+                        <p>Chocolate Artesanal Premium</p>
+                        <p>Tradición cordobesa desde Montería, Colombia.</p>
+                    </div>
+                    <div>
+                        <h4>Contacto</h4>
+                        <p>📧 info@pilardeoro.com</p>
+                        <p>📱3114056665</p>
+                        <div class="footer-socials">
+                            <span title="Facebook">f</span>
+                            <span title="Instagram">📷</span>
+                            <span title="WhatsApp">💬</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Información</h4>
+                        <p>Envíos a toda Colombia</p>
+                        <p>Garantía de calidad</p>
+                        <p>100% Artesanal</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 francisco navarro. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="index.html">Inicio</a>
+                        <a href="recursos.html">Productos</a>
+                        <a href="nosotros.html">Nosotros</a>
+                        <a href="#">Política de Privacidad</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+</div>
+
+</body>
+</html>

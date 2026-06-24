@@ -1,0 +1,743 @@
+/* ==========================================================================
+   1. PALETA DE COLORES Y TIPOGRAFÍA COHERENTE (Requisito)
+   ========================================================================== */
+:root {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    /* Paleta de colores Premium y Coherente con Chocolate Artesanal */
+    --color-principal-oscuro: #271807; /* Marrón cacao profundo */
+    --color-secundario-marron: #3b2714; /* Marrón chocolate base */
+    --color-dorado-premium: #c79a3f;   /* Dorado para resaltar detalles */
+    --color-dorado-hover: #8f692f;     /* Dorado oscuro interactivo */
+    --color-texto-parrafo: #564236;    /* Suave para lectura prolongada */
+    --color-fondo-crema: #faf4eb;      /* Fondo cálido general */
+    --color-blanco-tarjeta: #ffffff;   /* Blanco puro para contraste */
+    --color-borde-suave: #ebdccb;      /* Grisáceo cálido para divisiones */
+}
+
+/* ==========================================================================
+   2. ESTILOS BASE: FONDO, MÁRGENES, PADDING Y ALINEACIÓN (Requisito)
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-fondo-crema);
+    color: var(--color-secundario-marron);
+    line-height: 1.6;
+}
+
+/* Alineación de texto y márgenes de los encabezados globales */
+h1, h2, h3, h4 {
+    color: var(--color-secundario-marron);
+    margin-bottom: 1rem;
+}
+
+p {
+    color: var(--color-texto-parrafo);
+    margin-bottom: 1rem;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Estructura de Contenedores con Padding y Márgenes consistentes */
+.container {
+    width: min(1180px, 100% - 2rem);
+    margin: 0 auto;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+}
+
+/* --- Cabecera y Navegación --- */
+.site-header {
+    background: linear-gradient(180deg, var(--color-principal-oscuro) 0%, var(--color-secundario-marron) 100%);
+    color: #f6e2c7;
+    padding: 1rem 0 0;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+}
+
+.brand { display: flex; align-items: center; gap: 0.9rem; }
+.logo { width: 50px; height: auto; border-radius: 0.8rem; background: #fff; padding: 0.45rem; }
+.brand-title { display: block; font-size: 1rem; font-weight: 700; letter-spacing: 0.12em; }
+.brand-subtitle { display: block; color: #d9c39c; font-size: 0.85rem; }
+.action-button,
+.cart-button,
+.menu-toggle {
+    border: none;
+    border-radius: 999px;
+    padding: 0.7rem 1rem;
+    background: rgba(255, 255, 255, 0.12);
+    color: #f6e2c7;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.action-button:hover,
+.cart-button:hover,
+.menu-toggle:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+.cart-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    position: relative;
+}
+
+.cart-button span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.4rem;
+    height: 1.4rem;
+    padding: 0 0.35rem;
+    border-radius: 999px;
+    background: var(--color-dorado-premium);
+    color: var(--color-principal-oscuro);
+    font-size: 0.75rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    flex: 1 1 280px;
+    min-width: 0;
+    max-width: 320px;
+}
+
+.search-form input {
+    width: 100%;
+    min-width: 0;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--color-principal-oscuro);
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.search-form input::placeholder {
+    color: #d9c39c;
+}
+
+.search-form input:focus {
+    outline: none;
+    border-color: var(--color-dorado-premium);
+    background: #ffffff;
+}
+
+.menu-toggle {
+    width: 44px;
+    height: 44px;
+    justify-content: center;
+}
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem 0 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.main-nav a {
+    color: #d9c39c;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    transition: color 0.3s ease;
+}
+
+.main-nav a.active, .main-nav a:hover { color: #fff; }
+
+/* ==========================================================================
+   3. ESTILOS PARA LAS MINIATURAS DE LA GALERÍA / PRODUCTOS (Requisito)
+   ========================================================================== */
+.featured-products, .products-list {
+    padding: 4rem 0;
+}
+
+.section-header {
+    text-align: center; /* Alineación de texto centralizada */
+    margin-bottom: 2.5rem;
+}
+
+/* Grilla adaptable (Diseño Responsivo sin romper filas) */
+.products-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+/* Tarjeta contenedora de la miniatura */
+.product-card {
+    background: var(--color-blanco-tarjeta);
+    border: 1px solid var(--color-borde-suave);
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+    text-align: center; /* Alineación del texto del producto */
+    box-shadow: 0 4px 15px rgba(49, 34, 20, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(49, 34, 20, 0.1);
+}
+
+/* Estilos específicos de la miniatura de la galería */
+.card-image-container {
+    position: relative;
+    background: linear-gradient(180deg, #fdf9f4 0%, #f4eade 100%);
+    border-radius: 0.5rem;
+    padding: 1.5rem 1rem;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image {
+    max-height: 160px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-title { font-size: 0.95rem; font-weight: 600; color: #4a3321; margin: 0.5rem 0; }
+.product-price { font-size: 1.15rem; font-weight: 700; color: var(--color-secundario-marron); margin-bottom: 0.85rem; }
+
+/* Botones universales de acción */
+.buy-button {
+    background: var(--color-dorado-premium);
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 0.65rem 1rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    width: 100%;
+    text-transform: uppercase;
+    transition: background-color 0.2s ease;
+}
+.buy-button:hover { background: var(--color-dorado-hover); }
+
+/* ==========================================================================
+   4. ESTILOS PARA EL FORMULARIO DE CONTACTO (Requisito)
+   ========================================================================== */
+.contact-section {
+    padding: 3rem 0 5rem;
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--color-blanco-tarjeta);
+    padding: 2.5rem; /* Padding controlado interno */
+    border-radius: 1rem;
+    border: 1px solid var(--color-borde-suave);
+    box-shadow: 0 6px 20px rgba(49, 34, 20, 0.05);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem; /* Separación simétrica de los campos */
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-secundario-marron);
+}
+
+/* Campos de entrada de datos estéticos */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem; /* Margen interior cómodo */
+    border: 1px solid var(--color-borde-suave);
+    border-radius: 4px;
+    background-color: #fdf9f4;
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+/* Interacción enfocada (Focus) */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-dorado-premium);
+    background-color: #ffffff;
+}
+
+/* ==========================================================================
+   5. DISEÑO RESPONSIVO (MEDIA QUERIES) (Requisito)
+   ========================================================================== */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: nowrap;
+    overflow: hidden;
+}
+.menu-toggle { display: none; }
+.desktop-only { display: inline-flex; }
+.mobile-only { display: none; }
+
+/* Vista para Tablets y Móviles */
+@media (max-width: 860px) {
+    .top-bar { flex-wrap: nowrap; }
+    .desktop-only { display: none; }
+    .mobile-only { display: flex; }
+    .menu-toggle { display: inline-flex; width: 44px; height: 44px; justify-content: center; align-items: center; border: none; border-radius: 50%; background: rgba(255,255,255,0.12); color:#f6e2c7; cursor:pointer; }
+    
+    /* Menú colapsable responsivo */
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem 1.25rem;
+        background: rgba(39, 26, 12, 0.97);
+        border-radius: 1.25rem;
+        margin: 0.75rem auto 1rem;
+        width: min(95%, 420px);
+    }
+    .main-nav.active { display: flex; }
+    .main-nav a { display: none; width: 100%; padding: 0.6rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+    .main-nav.active a { display: block; }
+}
+
+/* Estilos de maquetación avanzada para la Tienda y Detalles */
+.store-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.product-detail-view {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    border: 1px solid var(--color-borde-suave);
+}
+
+/* Adaptación fluida para pantallas pequeñas de celulares */
+@media (max-width: 768px) {
+    .store-layout,
+    .product-detail-view {
+        grid-template-columns: 1fr; /* Pasa de columnas a filas verticales automáticamente */
+    }
+    
+    .contact-container {
+        padding: 1.5rem; /* Reduce padding para optimizar espacio en celulares */
+    }
+}
+
+/* --- Pie de Página --- */
+.site-footer {
+    background: linear-gradient(135deg, var(--color-principal-oscuro) 0%, var(--color-secundario-marron) 100%);
+    color: #f6e2c7;
+    padding: 4rem 0 2rem;
+    margin-top: auto;
+    border-top: 3px solid var(--color-dorado-premium);
+}
+
+.footer-grid {
+    display: grid;
+    gap: 3rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin-bottom: 3rem;
+}
+
+.footer-grid > div {
+    padding: 1.5rem;
+}
+
+.footer-grid > div:first-child strong {
+    display: block;
+    font-size: 1.3rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.8rem;
+    color: var(--color-dorado-premium);
+}
+
+.footer-grid > div h4 {
+    color: var(--color-dorado-premium);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid rgba(199, 154, 63, 0.3);
+    padding-bottom: 0.5rem;
+}
+
+.footer-grid > div p {
+    color: #d9c39c;
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+    line-height: 1.7;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    color: var(--color-dorado-premium);
+    transition: all 0.3s ease;
+}
+
+.footer-socials span {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.footer-socials span:hover {
+    transform: scale(1.2);
+    color: #ffffff;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 2rem;
+    text-align: center;
+    color: #c9a872;
+    font-size: 0.9rem;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #c9a872;
+}
+
+.footer-bottom .footer-links {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.footer-bottom .footer-links a {
+    color: #d9c39c;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom .footer-links a:hover {
+    color: var(--color-dorado-premium);
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .site-footer {
+        padding: 3rem 0 1.5rem;
+    }
+    
+    .footer-grid {
+        gap: 2rem;
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-grid > div {
+        padding: 1rem;
+        text-align: center;
+    }
+    
+    .footer-bottom .footer-links {
+        gap: 1rem;
+    }
+}
+/* ==========================
+   SECCIÓN NOSOTROS
+========================== */
+
+.about-section{
+    padding: 4rem 0;
+}
+
+.about-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.about-copy h2{
+    color: #3b2714;
+    margin-bottom: 1rem;
+}
+
+.about-copy p{
+    line-height: 1.8;
+    color: #555;
+}
+
+.about-image{
+    
+    background-image: url('../asset/imagen2.jfif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 450px;
+    width: 100%;
+
+}
+
+/* ==========================
+   CONTACTO
+========================== */
+
+.contact-section{
+    padding: 3rem 0 5rem;
+}
+
+.contact-card{
+    max-width: 650px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 16px;
+    border: 1px solid #ebdccb;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.contact-title{
+    text-align: center;
+    color: #3b2714;
+    margin-bottom: 2rem;
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-label{
+    display: block;
+    margin-bottom: .5rem;
+    font-weight: 600;
+    color: #3b2714;
+}
+
+.form-input{
+    width: 100%;
+    padding: .9rem;
+    border: 1px solid #d7c4ae;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: .3s;
+}
+
+.form-input:focus{
+    border-color: #8b5e34;
+}
+
+.submit-btn{
+    border: none;
+    cursor: pointer;
+    padding: 1rem;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px){
+
+    .about-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .about-image{
+        min-height: 250px;
+    }
+
+    .contact-card{
+        padding: 1.5rem;
+    }
+}
+/* ==========================
+   LAYOUT TIENDA
+========================== */
+
+.store-layout{
+    display:grid;
+    grid-template-columns:250px 1fr;
+    gap:2rem;
+    padding:2rem 0;
+}
+
+/* ==========================
+   FILTROS
+========================== */
+
+.filters-sidebar{
+    background:#fff;
+    padding:1.5rem;
+    border-radius:1rem;
+    border:1px solid #ebdccb;
+    height:fit-content;
+}
+
+.filter-group{
+    margin-top:1rem;
+}
+
+.filters-sidebar h3{
+    margin-bottom:1rem;
+}
+
+.filters-sidebar h4{
+    margin-bottom:.5rem;
+}
+
+/* ==========================
+   PRODUCTOS
+========================== */
+
+.products-grid{
+    margin-top:1.5rem;
+}
+
+/* ==========================
+   BOTONES
+========================== */
+
+.buy-button{
+    text-decoration:none;
+    cursor:pointer;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width:768px){
+
+    .store-layout{
+        grid-template-columns:1fr;
+    }
+
+    .filters-sidebar{
+        margin-bottom:2rem;
+    }
+}
+
+/* CONTENEDOR PRINCIPAL */
+.detail-main {
+    padding: 3rem 0;
+}
+
+/* TARJETA DEL PRODUCTO */
+.product-detail-view {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    border: 1px solid #ebdccb;
+}
+
+/* IMAGEN */
+.detail-image {
+    width: 100%;
+    border-radius: 1rem;
+    background: #fdf9f4;
+    padding: 2rem;
+}
+
+/* TÍTULO */
+.detail-title {
+    color: #3b2714;
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+/* PRECIO */
+.detail-price {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+/* DESCRIPCIÓN */
+.description-block {
+    color: #564236;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* LISTA */
+.detail-list {
+    margin-top: 1rem;
+    padding-left: 1.2rem;
+}
+
+/* BOTÓN */
+.detail-button {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .product-detail-view {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-title {
+        font-size: 1.8rem;
+    }
+}

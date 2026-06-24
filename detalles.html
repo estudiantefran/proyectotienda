@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="./css/styles_2.css">
+    <title>Pilar de Oro · Vista Ampliada</title>
+</head>
+<body>
+    <div class="page">
+        <!-- HEADER SEMÁNTICO -->
+        <header class="site-header">
+            <div class="top-bar container">
+                <div class="brand">
+                    <img src="./asset/logo.png" alt="Pilar de Oro logo" class="logo">
+                    <div>
+                        <span class="brand-title">PILAR DE ORO</span>
+                        <span class="brand-subtitle">Chocolate Artesanal</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <form class="search-form desktop-only" role="search">
+                        <input type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+                    </form>
+                    <button class="menu-toggle" aria-expanded="false" aria-label="Mostrar menú">☰</button>
+                    <button class="action-button desktop-only">Mi cuenta</button>
+                    <button class="cart-button desktop-only">Carrito <span>0</span></button>
+                </div>
+            </div>
+
+            <!-- NAV SEMÁNTICO -->
+            <nav class="main-nav container" aria-label="Navegación principal">
+                <a href="index.html">INICIO</a>
+                <a href="recursos.html">PRODUCTOS</a>
+                <a href="nosotros.html">NOSOTROS</a>
+                <a href="nosotros.html#contacto">CONTACTO</a>
+                <div class="nav-actions mobile-only">
+                    <form class="search-form" role="search">
+                        <input type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+                    </form>
+                    <button class="action-button">Mi cuenta</button>
+                    <button class="cart-button">Carrito <span>2</span></button>
+                </div>
+            </nav>
+        </header>
+
+        <!-- DETALLE DEL RECURSO -->
+        <main class="container detail-main">
+    <section class="product-detail-view">
+        <div class="detail-gallery">
+        <img
+            id="detail-image"
+            src=""
+            alt=""
+            class="detail-image">
+    </div>
+
+    <div class="detail-info">
+
+        <h1 id="detail-title" class="detail-title"></h1>
+
+        <p id="detail-price" class="product-price detail-price"></p>
+
+        <div class="description-block">
+
+            <h3>Información Completa:</h3>
+
+            <p id="detail-description"></p>
+
+            <div id="detail-full-info"></div>
+
+        </div>
+
+        <button class="buy-button detail-button"id="add-cart-btn">
+            AÑADIR DIRECTO AL CARRITO
+        </button>
+
+    </div>
+
+    </section>
+</main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <strong>PILAR DE ORO</strong>
+                        <p>Chocolate Artesanal Premium</p>
+                        <p>Tradición cordobesa desde Montería, Colombia.</p>
+                    </div>
+                    <div>
+                        <h4>Contacto</h4>
+                        <p>📧 info@pilardeoro.com</p>
+                        <p>📱3114056665</p>
+                        <div class="footer-socials">
+                            <span title="Facebook">f</span>
+                            <span title="Instagram">📷</span>
+                            <span title="WhatsApp">💬</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Información</h4>
+                        <p>Envíos a toda Colombia</p>
+                        <p>Garantía de calidad</p>
+                        <p>100% Artesanal</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 francisco navarro. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="index.html">Inicio</a>
+                        <a href="recursos.html">Productos</a>
+                        <a href="nosotros.html">Nosotros</a>
+                        <a href="#">Política de Privacidad</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="./js/resources.js"></script>
+</body>
+</html>

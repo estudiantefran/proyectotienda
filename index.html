@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/styles_2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script defer src="/js/menu.js"></script>
+    <script defer src="/js/carousel.js"></script>
+    <script defer src="/js/card.js"></script>
+    <title>Pilar de Oro · Inicio</title>
+</head>
+<body>
+    <div class="page">
+        <!-- HEADER SEMÁNTICO -->
+        <header class="site-header">
+            <div class="top-bar container">
+                <div class="brand">
+                    <img src="./asset/logo.png" alt="Pilar de Oro logo" class="logo">
+                    <div>
+                        <span class="brand-title">PILAR DE ORO</span>
+                        <span class="brand-subtitle">Chocolate Artesanal</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <form class="search-form desktop-only" role="search">
+                        <input type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+                    </form>
+                    <button class="menu-toggle" aria-expanded="false" aria-label="Mostrar menú">☰</button>
+                    <button class="action-button desktop-only">Mi cuenta</button>
+                    <button class="cart-button desktop-only">Carrito <span>0</span></button>
+                </div>
+            </div>
+
+            <!-- NAV SEMÁNTICO -->
+            <nav class="main-nav container" aria-label="Navegación principal">
+                <a href="index.html" class="active">INICIO</a>
+                <a href="recursos.html">PRODUCTOS</a>
+                <a href="nosotros.html">NOSOTROS</a>
+                <a href="nosotros.html#contacto">CONTACTO</a>
+                <div class="nav-actions mobile-only">
+                    <form class="search-form" role="search">
+                        <input type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+                    </form>
+                    <button class="action-button">Mi cuenta</button>
+                    <button class="cart-button">Carrito <span>2</span></button>
+                </div>
+            </nav>
+        </header>
+
+        <!-- MAIN SEMÁNTICO -->
+        <main>
+            <!-- REQUISITO INICIO: PRESENTACIÓN (CARRUSEL) -->
+            <section class="carousel" aria-label="Presentación de la marca">
+                <div class="carousel-container">
+                    <div class="carousel-slide active">
+                        <img src="./asset/imagen1.png" alt="Elaboración de chocolate artesanal">
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-caption">
+                            <h1 class="carousel-title">TRADICIÓN HECHA CHOCOLATE</h1>
+                            <p class="carousel-subtitle">Cacao artesanal, técnicas tradicionales, sabor único.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="./asset/imagen2.jfif" alt="Granos de cacao finos">
+                        <div class="carousel-overlay"></div>
+                        <div class="carousel-caption">
+                            <h1 class="carousel-title">PASIÓN POR EL CACAO</h1>
+                            <p class="carousel-subtitle">Tradición que se siente, sabor que nos une desde Montería.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-prev" aria-label="Anterior">❮</button>
+                <button class="carousel-btn carousel-next" aria-label="Siguiente">❯</button>
+                <div class="carousel-dots">
+                    <button class="dot active" aria-label="Ir a slide 1"></button>
+                    <button class="dot" aria-label="Ir a slide 2"></button>
+                </div>
+            </section>
+
+            <!-- REQUISITO INICIO: CATEGORÍAS -->
+            <section class="categories-section container" id="categorias">
+                <div class="section-header">
+                    <h2>NUESTRAS CATEGORÍAS</h2>
+                </div>
+                <div class="categories-grid">
+                    <article class="category-card">
+                        <div class="category-image-container">
+                            <img src="./asset/figyra1.jpeg" alt="Línea Tradicional Chocolate Costeño" class="category-image">
+                        </div>
+                        <div class="category-info">
+                            <h3>Chocolate Costeño</h3>
+                            <p>Nuestra receta tradicional artesanal con maíz cariaco. Tradición para toda la familia.</p>
+                            <a href="recursos.html" class="category-link">Ver Gramajes <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="category-card">
+                        <div class="category-image-container">
+                            <img src="./asset/figura2.jpeg" alt="Línea Gourmet Chocolatería Fina" class="category-image">
+                        </div>
+                        <div class="category-info">
+                            <h3>Línea Gourmet 70%</h3>
+                            <p>Exquisitos bocados artesanales elaborados con puro cacao de origen cordobés al 70%.</p>
+                            <a href="recursos.html" class="category-link">Ver Selección <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- REQUISITO INICIO: DESTACADOS -->
+            <section class="featured-products container" id="productos">
+                <div class="section-header">
+                    <h2>PRODUCTOS DESTACADOS</h2>
+                </div>
+                <div class="products-grid">
+                    <!-- Cada producto es un ARTICLE independiente -->
+                    <article class="product-card">
+                        <div class="card-image-container">
+                            <img src="./asset/choco50gr.jpeg" alt="Chocolate Costeño Artesanal 50g" class="product-image">
+                            <button class="wishlist-btn" aria-label="Añadir a lista de deseos">❤️</button>
+                        </div>
+                        <h3 class="product-title">Chocolate Costeño 50g</h3>
+                        <p class="product-price">$ 6.500</p>
+                        <a href="./detalles.html?id=1" class="buy-button">VER DETALLE</a>
+                    </article>
+                    <article class="product-card">
+                        <div class="card-image-container">
+                            <img src="./asset/choco100gr.jpeg" alt="Chocolate Costeño Artesanal 100g" class="product-image">
+                            <button class="wishlist-btn" aria-label="Añadir a lista de deseos">❤️</button>
+                        </div>
+                        <h3 class="product-title">Chocolate Costeño 100g</h3>
+                        <p class="product-price">$ 11.500</p>
+                        <a href="./detalles.html?id=2" class="buy-button">VER DETALLE</a>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER SEMÁNTICO -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <strong>PILAR DE ORO</strong>
+                        <p>Chocolate Artesanal Premium</p>
+                        <p>Tradición cordobesa desde Montería, Colombia.</p>
+                    </div>
+                    <div>
+                        <h4>Contacto</h4>
+                        <p>📧 info@pilardeoro.com</p>
+                        <p>📱3114056665</p>
+                        <div class="footer-socials">
+                            <span title="Facebook">f</span>
+                            <span title="Instagram">📷</span>
+                            <span title="WhatsApp">💬</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Información</h4>
+                        <p>Envíos a toda Colombia</p>
+                        <p>Garantía de calidad</p>
+                        <p>100% Artesanal</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 francisco navarro. Todos los derechos reservados.</p>
+                    <div class="footer-links">
+                        <a href="index.html">Inicio</a>
+                        <a href="recursos.html">Productos</a>
+                        <a href="nosotros.html">Nosotros</a>
+                        <a href="#">Política de Privacidad</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
